@@ -1,1 +1,1 @@
-Welcome to the Mechatronics-Log wiki!
+This will be where I keep all of my logs for Programming the mechatronics projects in the DPEA.
