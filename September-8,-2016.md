@@ -1,0 +1,1 @@
+Today we started working a bit in UI because we finished hardware. We read a bit of Ian's UI document and also worked on setting up a blog page for the programming team.
