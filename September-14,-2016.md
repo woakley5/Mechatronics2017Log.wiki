@@ -7,9 +7,9 @@ This declares the direction (1 for forwards, -1 for backwards) and also accepts 
 that .transitionTo will still work in all current implementations. The actual change occurs in
 .draw() (scene.js line 849) where it multiplies by the number inputted to .transitionTo().
 
-    var dx = windowWidth * easeInOutCubic(transDt / 1000, 0, 1, 1);
+   var dx = windowWidth * easeInOutCubic(transDt / 1000, 0, 1, 1);
           activeTranslate[0] = windowWidth * transitionDirection - dx * transitionDirection;  //multiplies transition variables by direction variable
-    this.pastScene.drawWithTranslate(-dx * transitionDirection, 0); //multiplies movement direction by direction variable
+   this.pastScene.drawWithTranslate(-dx * transitionDirection, 0); //multiplies movement direction by direction variable
 
 
 
