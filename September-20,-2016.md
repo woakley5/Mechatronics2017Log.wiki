@@ -1,0 +1,1 @@
+Today I helped Jennie and Mason work on their UI. Liam and I also began exploring some of the Arcade games and how they work. Tomorrow we will be imaging the tablets so that we can begin using them in development.
