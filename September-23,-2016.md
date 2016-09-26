@@ -1,0 +1,1 @@
+Today we continued imaging tablets and also gave a tour of some of the arcade games to parents.
