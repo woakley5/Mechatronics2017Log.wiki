@@ -10,4 +10,4 @@ These are the errors shown when the UI program tries to read the broken sensors.
 The diagnostic program I wrote on my laptop for the powerplank. It simply prints the value of a pin out to the serial monitor. We noticed that the broken sensors would not change value however we tested a working one to confirm that the software was not at fault.
 
 ![](http://s22.postimg.org/ehhuvacs1/IMG_0049.jpg)
-An overview of the powerplank setup I created under console 10.
+An overview of the powerplank setup I created under console 10. The black/white/orange cable is attached to the sensor we believe to be broken.
