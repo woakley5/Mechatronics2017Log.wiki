@@ -1,0 +1,1 @@
+![](http://s3.postimg.org/pebntsppf/Mechatronics_Logo.png)
