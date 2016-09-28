@@ -1,0 +1,1 @@
+Today we continued working on Console 10. We replaced some sensors and got the RPM label to work again on the ice skater game. We found more bugs, specifically when the games are played out of order.
