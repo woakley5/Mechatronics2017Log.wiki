@@ -1,0 +1,1 @@
+Today I continued working on Console 2. I worked on making the programming for the chaotic and wave pendulums event based and make a basic UI to control them. I documented some more bugs in the repository and fixed a bug where the steppers would not retract from the chaos pendulum after the first time.
