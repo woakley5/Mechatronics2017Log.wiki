@@ -1,0 +1,1 @@
+During October we moved over to Console 6 where we will be working full time on writing everything from scratch.
