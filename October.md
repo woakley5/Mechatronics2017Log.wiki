@@ -39,3 +39,11 @@ Reverse Golf is in a working state, however we are planning on revising the up/d
 
 > The thinking for this new code block (replacing upper in loop) is that every 1000 milliseconds the computer will select a hole to change. This will hopefully make it so that the timing is more consistent across games and it will be easier for the player to follow.
 
+##Displacement & Buoyancy
+These games were relatively easy to implement as they just use values to change the distance of each stepper. Each state also implements the ball piston so that the ball can advance in the game. In the future, we would like to use sliders to control the distance of each stepper so that the user can observe the different physics effects.
+
+##Magnetic Arms
+We successfully implemented a demo into the Magnetic Arms function using all prior functions that we wrote to control the pistons and magnetic arms. We also have it reset if the ball falls into the lift similarly to the golf game. Finally, we implemented the initial front left corner ball lift as part of the Magnetic Arms state and the top piston.
+
+##Arm
+The arm has been the most problematic due to the design of the mechanics and the overall accuracy problems of the mechanism. We found it very hard to consistently pick up weights and move them. Even though the programming we have is relatively simple (values for the angle and distance of the arm) we must rethink the hardware and make it work better for our needs. Mr. Shaeer proposed adding a source of resistance to the arm when moving to prevent any slop in the gear system underneath. We also proposed an electromagnet instead of the piston or chamfering the piston and hole. The solution has yet to be decided. We are also working on getting the weights to randomize so that one heavy one is shown and the rest are light.
