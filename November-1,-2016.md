@@ -1,0 +1,1 @@
+Today we continued working on the randomization of the weights in the Arm game. We have found this nasty bug where one generated number is very long and the steppers dont always follow the generated numbers. We thought it would be beneficial tomorrow to calibrate the steppers so that we know each is turning exactly the amount that we think they are. 
