@@ -5,9 +5,9 @@ This will be where I keep all of my logs for programming Mechatronics projects i
 > ^coding squad plus or minus a few
 
 ##September
-[September 6](https://github.com/woakley5/Mechatronics-Log/wiki/September-6,-2016)
-[September 8](https://github.com/woakley5/Mechatronics-Log/wiki/September-8,-2016)
-[September 9](https://github.com/woakley5/Mechatronics-Log/wiki/September-9,-2016)
+[September 6 -](https://github.com/woakley5/Mechatronics-Log/wiki/September-6,-2016)
+[September 8 -](https://github.com/woakley5/Mechatronics-Log/wiki/September-8,-2016)
+[September 9 -](https://github.com/woakley5/Mechatronics-Log/wiki/September-9,-2016)
 [September 12](https://github.com/woakley5/Mechatronics-Log/wiki/September-12,-2016)
 [September 13](https://github.com/woakley5/Mechatronics-Log/wiki/September-13,-2016)
 [September 14](https://github.com/woakley5/Mechatronics-Log/wiki/September-14,-2016)
