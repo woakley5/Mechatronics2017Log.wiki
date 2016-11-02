@@ -1,3 +1,4 @@
+##Console 6
 Today we continued working on the randomization of the weights in the Arm game. We have found this nasty bug where one generated number is very long and the steppers dont always follow the generated numbers. We thought it would be beneficial tomorrow to calibrate the steppers so that we know each is turning exactly the amount that we think they are. 
 
 ![](https://raw.githubusercontent.com/woakley5/Mechatronics-Log/master/IMG_0083.JPG)
@@ -32,6 +33,7 @@ Today we continued working on the randomization of the weights in the Arm game. 
 
 > For whatever reason I dont think that the generated values are being passed properly. We need to find a different way to generate the numbers.
 
+##Maze
 I also began working on the maze from a different console. Today I finished programming both the hardware and a very simple UI to control the X/Y axes. 
 
 ![](https://raw.githubusercontent.com/woakley5/Mechatronics-Log/master/IMG_0082.JPG)
