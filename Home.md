@@ -6,7 +6,7 @@ This will be where I keep all of my logs for programming Mechatronics projects i
 
 ##September
 [September 6 -](https://github.com/woakley5/Mechatronics-Log/wiki/September-6,-2016)
--
+~
 [September 8 -](https://github.com/woakley5/Mechatronics-Log/wiki/September-8,-2016)
 [September 9 -](https://github.com/woakley5/Mechatronics-Log/wiki/September-9,-2016)
 [September 12 -](https://github.com/woakley5/Mechatronics-Log/wiki/September-12,-2016)
