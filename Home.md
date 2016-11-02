@@ -39,4 +39,4 @@ This will be where I keep all of my logs for programming Mechatronics projects i
 [All Month](https://github.com/woakley5/Mechatronics-Log/wiki/October-1--~-31,-2016)
 
 ##November
-[November 1](https://github.com/woakley5/Mechatronics-Log/wiki/October-1--~-31,-2016)
+[November 1](https://github.com/woakley5/Mechatronics-Log/wiki/November-1,-2016)
