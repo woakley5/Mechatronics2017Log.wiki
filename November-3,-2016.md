@@ -23,5 +23,5 @@ Today I continued working on Console 6. I attempted to revise the randomization 
         }
       }
     }
-
+>Loop function for amib2
 Ideally, this code should update the stepper position whenever a value change on the master is sensed. In practice, this works the first time however gets messed up in subsequent attempts to randomize the cups. I think I need to implement a way that resets the values after randomizing.
