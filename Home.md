@@ -1,9 +1,5 @@
 This will be where I keep all of my logs for programming Mechatronics projects in the DPEA.
-
-![](https://raw.githubusercontent.com/woakley5/Mechatronics-Log/master/IMG_8199.JPG)
-
-> ^coding squad plus or minus a few
-
+#Table Of Contents
 ##September
 [September 6](https://github.com/woakley5/Mechatronics-Log/wiki/September-6,-2016)
 ~
@@ -46,3 +42,8 @@ This will be where I keep all of my logs for programming Mechatronics projects i
 [November 3](https://github.com/woakley5/Mechatronics2017Log/wiki/November-3,-2016)
 ~
 [November 7](https://github.com/woakley5/Mechatronics2017Log/wiki/November-7,-2016)
+
+
+![](https://raw.githubusercontent.com/woakley5/Mechatronics-Log/master/IMG_8199.JPG)
+
+> ^coding squad plus or minus a few
