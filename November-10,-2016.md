@@ -1,0 +1,2 @@
+##Console 6
+Today we talked with Mr. Shaeer about moving forward with the UI for the console. He feels that we should work more on the Arm to get it in a working state before we move on. We also discussed changing the scale mechanism to better hold the cups in a way that we could move them around. 
