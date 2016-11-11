@@ -42,6 +42,10 @@ This will be where I keep all of my logs for programming Mechatronics projects i
 [November 3](https://github.com/woakley5/Mechatronics2017Log/wiki/November-3,-2016)
 ~
 [November 7](https://github.com/woakley5/Mechatronics2017Log/wiki/November-7,-2016)
+~
+[November 9](https://github.com/woakley5/Mechatronics2017Log/wiki/November-9,-2016)
+~
+[November 10](https://github.com/woakley5/Mechatronics2017Log/wiki/November-10,-2016)
 
 ___
 
