@@ -48,6 +48,8 @@ This will be where I keep all of my logs for programming Mechatronics projects i
 [November 10](https://github.com/woakley5/Mechatronics2017Log/wiki/November-10,-2016)
 ~
 [November 14](https://github.com/woakley5/Mechatronics2017Log/wiki/November-14,-2016)
+~
+[November 16](https://github.com/woakley5/Mechatronics2017Log/wiki/November-16,-2016)
 ___
 
 ![](https://raw.githubusercontent.com/woakley5/Mechatronics-Log/master/IMG_8199.JPG)
