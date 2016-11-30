@@ -1,5 +1,5 @@
 ##Console 6
-Today with Console 6 we fine-tuned the UI for the Arm. We now have it working somewhat accureatly and it consistently picks up the weights. The biggest issue we were having is that some weights would collide with others when taking a certain path of movement. Liam fixed this by extending the "intermediate positions" that we have for  the scale. Here is an image of all of the weights on the scale that we moved using the UI:
+Today with Console 6 we fine-tuned the UI for the Arm. We now have it working somewhat accureatly and it consistently picks up the weights. The biggest issue we were having is that some weights would collide with others when taking a certain path of movement. Liam fixed this by extending the "intermediate positions" that we have for  the scale. [Here](https://www.youtube.com/watch?v=-5F3aQzZTy4&feature=youtu.be) is a video of it working.
 
 ![](https://raw.githubusercontent.com/woakley5/Mechatronics2017Log/master/IMG_0120.JPG)
 
