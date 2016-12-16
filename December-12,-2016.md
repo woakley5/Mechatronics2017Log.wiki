@@ -1,3 +1,4 @@
+##Console 6
 Today we fixed up Ballchecking on our console. We found that the problem of getting stuck at certain locations was caused by this line:
 
     BCSketch.prototype.updateReadiness = function(amibNumber, readiness)
