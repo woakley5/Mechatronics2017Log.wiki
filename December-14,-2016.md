@@ -1,3 +1,4 @@
+##Console 6
 Today I got 2 tablet mode working on our console. This required a slight change in the master .ino file like this:
 
     //Original code under setup
