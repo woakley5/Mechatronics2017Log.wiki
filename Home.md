@@ -58,9 +58,19 @@ This will be where I keep all of my logs for programming Mechatronics projects i
 ##December
 [December 2](https://github.com/woakley5/Mechatronics2017Log/wiki/December-2,-2016)
 ~
-[December 3](https://github.com/woakley5/Mechatronics2017Log/wiki/December-3,-2016)
+[December 5](https://github.com/woakley5/Mechatronics2017Log/wiki/December-5,-2016)
 ~
-[December 4](https://github.com/woakley5/Mechatronics2017Log/wiki/December-4,-2016)
+[December 6](https://github.com/woakley5/Mechatronics2017Log/wiki/December-6,-2016)
+~
+[December 7](https://github.com/woakley5/Mechatronics2017Log/wiki/December-7,-2016)
+~
+[December 9](https://github.com/woakley5/Mechatronics2017Log/wiki/December-9,-2016)
+~
+[December 12](https://github.com/woakley5/Mechatronics2017Log/wiki/December-12,-2016)
+~
+[December 13](https://github.com/woakley5/Mechatronics2017Log/wiki/December-13,-2016)
+~
+[December 14](https://github.com/woakley5/Mechatronics2017Log/wiki/December-14,-2016)
 
 ___
 
