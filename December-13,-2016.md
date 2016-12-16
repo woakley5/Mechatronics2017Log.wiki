@@ -1,3 +1,4 @@
+##Console 6
 Today we continued Ballchecking and fixed some minor bugs. We also added more BCSketch.checkBall calls into our UI to make the whole thing work like we want it to. Additionally, we filled Displacement and Buoyancy with water for the first time. These games needed some cleaning out because they have been sitting empty for so long so we took some time to clean the acrylic and glass. We also replaced 3 of the glasses because they had a lot of corrosion on the bottom. The Buoyancy tank also has a small crack in it. Here is a picture:
 ![](https://raw.githubusercontent.com/woakley5/Mechatronics2017Log/master/image000000.jpg)
 
