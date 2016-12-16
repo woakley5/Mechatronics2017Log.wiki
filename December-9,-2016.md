@@ -1,1 +1,2 @@
+##Console 6
 Today we started implementing the Ballchecking library. We found this to be somewhat challenging because our console is the only one with four AMIBS. This meant that we had to edit more of the BCSketch.js file than we originally expected. At the end of today we have the console working in a state where the ball will cycle, however it gets stuck at the Arm position. We also have to finish implementing the remaining noBall functions.
