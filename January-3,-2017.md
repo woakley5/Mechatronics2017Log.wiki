@@ -6,3 +6,7 @@
 I also transferred ownership of some repositories on my account to the dpengineering organization. This includes the MechUIConsole06Slave and ArcadeDocs repository. I wrote some documents over the break about setting up and configuring the arcade tablets.
 
 **Moving Forward:**  We would like to fix some bugs where ballchecking freezes and continue prototyping our bubble mechanism. We are almost done with the console!!
+
+_____
+![](https://github.com/woakley5/Mechatronics2017Log/blob/master/IMG_0153.JPG)
+>The buoyancy tank being filled up today
