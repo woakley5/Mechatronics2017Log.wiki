@@ -85,7 +85,7 @@ ___
 
 ![](https://raw.githubusercontent.com/woakley5/Mechatronics2017Log/master/IMG_8199.JPG)
 
-> ^coding squad plus or minus a few
+> ^chai squad plus or minus a few
 
 
 
