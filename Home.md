@@ -78,6 +78,8 @@ This will be where I keep all of my logs for programming Mechatronics projects i
 [January 4](https://github.com/woakley5/Mechatronics2017Log/wiki/January-4,-2017)
 ~
 [January 5](https://github.com/woakley5/Mechatronics2017Log/wiki/January-5,-2017)
+~
+[January 6](https://github.com/woakley5/Mechatronics2017Log/wiki/January-6,-2017)
 
 ___
 
