@@ -1,0 +1,5 @@
+**Objective:** Get the infinity mirror library working on the new mirror.
+
+**Progress:** Today Liam, Kevin and I started working on the infinity mirror that Andriana has been building. Currently, it works with some random demos I wrote at SolidWorks, however we are hoping to implement the coordinate conversion libary that was written for console 8. This basically takes 2 inputs, the direction and magnitude of tilt, and converts them to values for each of the 3 steppers. We would like to get this working with a touchpad-type system similar to the maze. Today we made a little progress in unpacking the library, however we will need some more guidance in actually implementing it.
+
+**Moving Forward:** Still working on implementing the library. Mr. Shaeer is getting in contact with Luke Seale (the guy who wrote the libary) for some advice. We are also waiting on the NeoPixels to be installed.
